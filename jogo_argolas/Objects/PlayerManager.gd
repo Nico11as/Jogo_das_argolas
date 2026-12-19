@@ -28,7 +28,6 @@ func _process(delta: float) -> void:
 	pass
 
 func changeRings(ring_posi: Vector2):
-	print("PORRA")
 	center.global_position = ring_posi
 	var player_last_position: Vector2 = ball.global_position
 	
