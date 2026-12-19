@@ -1,9 +1,15 @@
 [gd_scene format=3 uid="uid://boqysptk03mt8"]
 
 [ext_resource type="PackedScene" uid="uid://bfh6pv2of1ggw" path="res://Objects/Ring.tscn" id="1_ala78"]
+[ext_resource type="Texture2D" uid="uid://b8k7gkthin3t4" path="res://icon.svg" id="1_rqu5t"]
 [ext_resource type="PackedScene" uid="uid://dfeh1p6a5r440" path="res://Objects/player.tscn" id="3_rqu5t"]
 
 [node name="Node2D" type="Node2D" unique_id=946164857]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=282071640]
+position = Vector2(995, 524)
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("1_rqu5t")
 
 [node name="Circulo" parent="." unique_id=12081789 instance=ExtResource("1_ala78")]
 position = Vector2(249, 494)

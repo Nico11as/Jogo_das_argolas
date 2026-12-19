@@ -27,13 +27,15 @@ func _process(delta: float) -> void:
 		ball.global_position += dir * 20
 	pass
 
-func changeRings(ring_posi: Vector2):
+func changeRings(ring_posi: Vector2, contact_point: Vector2):
+	if slotted: return
+	
 	center.global_position = ring_posi
-	var player_last_position: Vector2 = ball.global_position
+	#var player_last_position: Vector2 = ball.global_position
 	
 	global_position = center.global_position
-	center.global_position = global_position
-	ball.global_position = player_last_position
+	center.global_position = contact_point
+	ball.global_position = contact_point
 	
 	slotted = true
 	pass
