@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://dfeh1p6a5r440"]
+
+[ext_resource type="Script" uid="uid://bwiq77gnifux5" path="res://Objects/PlayerManager.gd" id="1_2i4gt"]
+[ext_resource type="Texture2D" uid="uid://cfjstubqh4i3" path="res://Circulo.svg" id="2_0ad8t"]
+[ext_resource type="Script" uid="uid://b07i8vqpwhx6e" path="res://Objects/ColliderComponent.gd" id="3_0ad8t"]
+[ext_resource type="Texture2D" uid="uid://b8k7gkthin3t4" path="res://icon.svg" id="3_x20fu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_2i4gt"]
+radius = 165.30281
+
+[node name="Player" type="Node2D" unique_id=1922824272]
+script = ExtResource("1_2i4gt")
+
+[node name="Bolinha" type="Sprite2D" parent="." unique_id=1943427786]
+position = Vector2(160, 0)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_0ad8t")
+
+[node name="Area2D" type="Area2D" parent="Bolinha" unique_id=262159395]
+script = ExtResource("3_0ad8t")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bolinha/Area2D" unique_id=814169292 groups=["Player"]]
+scale = Vector2(0.99999994, 0.99999994)
+shape = SubResource("CircleShape2D_2i4gt")
+
+[node name="Centro" type="Sprite2D" parent="." unique_id=530594787]
+rotation = 1.5707964
+scale = Vector2(0.115, 0.115)
+texture = ExtResource("3_x20fu")

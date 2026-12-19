@@ -11,9 +11,9 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	if Input.is_action_pressed("ui_accept"):
+	if Input.is_action_pressed("ui_accept"):# Faz a bolinha voar na direção correta
 		var dir = ((global_position - $Player.global_position).normalized())
-		$Player.global_position += -dir * 20 # Faz a bolinha voar na direção correta
+		$Player.global_position += -dir * 20 
 	if Input.is_action_pressed("ui_left"):
 		get_tree().reload_current_scene()
 	if Input.is_action_pressed("ui_right"):

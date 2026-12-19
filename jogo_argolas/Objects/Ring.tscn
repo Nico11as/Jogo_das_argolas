@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bfh6pv2of1ggw"]
+
+[ext_resource type="Texture2D" uid="uid://cfjstubqh4i3" path="res://Circulo.svg" id="1_71x6v"]
+[ext_resource type="Script" uid="uid://crfwdibvmxao2" path="res://Objects/RingManager.gd" id="2_mwi3h"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8bg8g"]
+radius = 163.15024
+
+[node name="Ring" type="Sprite2D" unique_id=12081789]
+texture = ExtResource("1_71x6v")
+script = ExtResource("2_mwi3h")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=638781424 groups=["Ring"]]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=308017347]
+shape = SubResource("CircleShape2D_8bg8g")
